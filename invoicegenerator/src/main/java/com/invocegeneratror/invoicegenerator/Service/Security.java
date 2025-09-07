@@ -37,7 +37,7 @@ public class Security {
                 .httpBasic().disable();  // disable browser auth popup
         http
                 .oauth2Login()
-                .defaultSuccessUrl("http://localhost:3000/home"); // or wherever your React app lives
+                .defaultSuccessUrl("https://invoice-generator-mu-five.vercel.app/home"); // or wherever your React app lives
 
         return http.build();
 
